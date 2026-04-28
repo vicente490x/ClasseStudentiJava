@@ -1,0 +1,265 @@
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Letto studente: vins
+[LOG] Letto studente: enzo
+[LOG] Letto studente: giovanni
+[LOG] Trovato: vins
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Letto studente: vins
+[LOG] Letto studente: enzo
+[LOG] Letto studente: giovanni
+[LOG] Stampa studenti
+[LOG] Aggiunto: fgra voto: 25
+[LOG] Stampa studenti
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Letto studente: Luca
+[LOG] Letto studente: Anna
+[LOG] Letto studente: Marco
+[LOG] Letto studente: Giulia
+[LOG] Letto studente: Paolo
+[LOG] Letto studente: Sara
+[LOG] Letto studente: Francesco
+[LOG] Letto studente: Elena
+[LOG] Letto studente: Davide
+[LOG] Letto studente: Martina
+[LOG] Letto studente: Alessio
+[LOG] Letto studente: Chiara
+[LOG] Letto studente: Gabriele
+[LOG] Letto studente: Federica
+[LOG] Letto studente: Simone
+[LOG] Letto studente: Valentina
+[LOG] Letto studente: Andrea
+[LOG] Letto studente: Roberta
+[LOG] Letto studente: Nicola
+[LOG] Letto studente: Beatrice
+[LOG] Letto studente: Stefano
+[LOG] Letto studente: Laura
+[LOG] Letto studente: Michele
+[LOG] Letto studente: Ilaria
+[LOG] Letto studente: Riccardo
+[LOG] Letto studente: Matteo
+[LOG] Letto studente: Francesca
+[LOG] Letto studente: Tommaso
+[LOG] Letto studente: Sofia
+[LOG] Letto studente: Emanuele
+[LOG] Letto studente: Alice
+[LOG] Letto studente: Vittorio
+[LOG] Letto studente: Noemi
+[LOG] Letto studente: Daniele
+[LOG] Letto studente: Carlotta
+[LOG] Letto studente: Giorgio
+[LOG] Letto studente: Serena
+[LOG] Letto studente: Lorenzo
+[LOG] Letto studente: Arianna
+[LOG] Letto studente: Fabio
+[LOG] Letto studente: Greta
+[LOG] Letto studente: Antonio
+[LOG] Letto studente: Martina2
+[LOG] Letto studente: Simone2
+[LOG] Letto studente: Elisa
+[LOG] Letto studente: Federico
+[LOG] Letto studente: Giada
+[LOG] Letto studente: Pietro
+[LOG] Letto studente: Claudia
+[LOG] Letto studente: Raffaele
+[LOG] Letto studente: Marta
+[LOG] Letto studente: Luigi
+[LOG] Letto studente: Veronica
+[LOG] Letto studente: Christian
+[LOG] Letto studente: Silvia
+[LOG] Letto studente: Alberto
+[LOG] Letto studente: Camilla
+[LOG] Letto studente: Davide2
+[LOG] Letto studente: Emma
+[LOG] Letto studente: Niccolò
+[LOG] Letto studente: Bianca
+[LOG] Letto studente: Edoardo
+[LOG] Letto studente: Asia
+[LOG] Letto studente: Massimo
+[LOG] Letto studente: Rebecca
+[LOG] Letto studente: Salvatore
+[LOG] Letto studente: Aurora
+[LOG] Letto studente: Mattia
+[LOG] Letto studente: Vanessa
+[LOG] Letto studente: Leonardo
+[LOG] Letto studente: Noah
+[LOG] Letto studente: Caterina
+[LOG] Letto studente: Dario
+[LOG] Letto studente: Isabella
+[LOG] Letto studente: Emanuela
+[LOG] Letto studente: Giacomo
+[LOG] Letto studente: Nina
+[LOG] Letto studente: Riccardo2
+[LOG] Letto studente: Valerio
+[LOG] Letto studente: Martina3
+[LOG] Letto studente: Tommaso2
+[LOG] Letto studente: Sofia2
+[LOG] Letto studente: Alessandro
+[LOG] Letto studente: Elisa2
+[LOG] Letto studente: Francesco2
+[LOG] Letto studente: Laura2
+[LOG] Letto studente: Gabriele2
+[LOG] Letto studente: Paolo2
+[LOG] Letto studente: Chiara2
+[LOG] Letto studente: Andrea2
+[LOG] Letto studente: Simone3
+[LOG] Letto studente: Luca2
+[LOG] Letto studente: Giulia2
+[LOG] Letto studente: Marco2
+[LOG] Letto studente: Sara2
+[LOG] Letto studente: Davide3
+[LOG] Letto studente: Anna2
+[LOG] Letto studente: Matteo2
+[LOG] Letto studente: Elena2
+[LOG] Letto studente: Nicola2
+[LOG] Letto studente: Beatrice2
+[LOG] Letto studente: Federico2
+[LOG] Letto studente: Valentina2
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Letto studente: Luca
+[LOG] Letto studente: Anna
+[LOG] Letto studente: Marco
+[LOG] Letto studente: Giulia
+[LOG] Letto studente: Paolo
+[LOG] Letto studente: Sara
+[LOG] Letto studente: Francesco
+[LOG] Letto studente: Elena
+[LOG] Letto studente: Davide
+[LOG] Letto studente: Martina
+[LOG] Letto studente: Alessio
+[LOG] Letto studente: Chiara
+[LOG] Letto studente: Gabriele
+[LOG] Letto studente: Federica
+[LOG] Letto studente: Simone
+[LOG] Letto studente: Valentina
+[LOG] Letto studente: Andrea
+[LOG] Letto studente: Roberta
+[LOG] Letto studente: Nicola
+[LOG] Letto studente: Beatrice
+[LOG] Letto studente: Stefano
+[LOG] Letto studente: Laura
+[LOG] Letto studente: Michele
+[LOG] Letto studente: Ilaria
+[LOG] Letto studente: Riccardo
+[LOG] Letto studente: Matteo
+[LOG] Letto studente: Francesca
+[LOG] Letto studente: Tommaso
+[LOG] Letto studente: Sofia
+[LOG] Letto studente: Emanuele
+[LOG] Letto studente: Alice
+[LOG] Letto studente: Vittorio
+[LOG] Letto studente: Noemi
+[LOG] Letto studente: Daniele
+[LOG] Letto studente: Carlotta
+[LOG] Letto studente: Giorgio
+[LOG] Letto studente: Serena
+[LOG] Letto studente: Lorenzo
+[LOG] Letto studente: Arianna
+[LOG] Letto studente: Fabio
+[LOG] Letto studente: Greta
+[LOG] Letto studente: Antonio
+[LOG] Letto studente: Martina2
+[LOG] Letto studente: Simone2
+[LOG] Letto studente: Elisa
+[LOG] Letto studente: Federico
+[LOG] Letto studente: Giada
+[LOG] Letto studente: Pietro
+[LOG] Letto studente: Claudia
+[LOG] Letto studente: Raffaele
+[LOG] Letto studente: Marta
+[LOG] Letto studente: Luigi
+[LOG] Letto studente: Veronica
+[LOG] Letto studente: Christian
+[LOG] Letto studente: Silvia
+[LOG] Letto studente: Alberto
+[LOG] Letto studente: Camilla
+[LOG] Letto studente: Davide2
+[LOG] Letto studente: Emma
+[LOG] Letto studente: Niccolò
+[LOG] Letto studente: Bianca
+[LOG] Letto studente: Edoardo
+[LOG] Letto studente: Asia
+[LOG] Letto studente: Massimo
+[LOG] Letto studente: Rebecca
+[LOG] Letto studente: Salvatore
+[LOG] Letto studente: Aurora
+[LOG] Letto studente: Mattia
+[LOG] Letto studente: Vanessa
+[LOG] Letto studente: Leonardo
+[LOG] Letto studente: Noah
+[LOG] Letto studente: Caterina
+[LOG] Letto studente: Dario
+[LOG] Letto studente: Isabella
+[LOG] Letto studente: Emanuela
+[LOG] Letto studente: Giacomo
+[LOG] Letto studente: Nina
+[LOG] Letto studente: Riccardo2
+[LOG] Letto studente: Valerio
+[LOG] Letto studente: Martina3
+[LOG] Letto studente: Tommaso2
+[LOG] Letto studente: Sofia2
+[LOG] Letto studente: Alessandro
+[LOG] Letto studente: Elisa2
+[LOG] Letto studente: Francesco2
+[LOG] Letto studente: Laura2
+[LOG] Letto studente: Gabriele2
+[LOG] Letto studente: Paolo2
+[LOG] Letto studente: Chiara2
+[LOG] Letto studente: Andrea2
+[LOG] Letto studente: Simone3
+[LOG] Letto studente: Luca2
+[LOG] Letto studente: Giulia2
+[LOG] Letto studente: Marco2
+[LOG] Letto studente: Sara2
+[LOG] Letto studente: Davide3
+[LOG] Letto studente: Anna2
+[LOG] Letto studente: Matteo2
+[LOG] Letto studente: Elena2
+[LOG] Letto studente: Nicola2
+[LOG] Letto studente: Beatrice2
+[LOG] Letto studente: Federico2
+[LOG] Letto studente: Valentina2
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] File non trovato
+[LOG] Aggiunto: vins voto: 25
+[LOG] Stampa studenti
+[LOG] END programma
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] File non trovato
+[LOG] Stampa studenti
+[LOG] Aggiunto: vins
+[LOG] Salvataggio completato
+[LOG] Salvataggio completato
+[LOG] END programma
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Caricati: 104
+[LOG] Stampa studenti
+[LOG] Stampa studenti
+[LOG] Salvataggio completato
+[LOG] END programma
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Caricati: 104
+[LOG] Stampa studenti
+[LOG] START programma
+[LOG] Caricamento: studenti.csv
+[LOG] Caricati: 100
+[LOG] Stampa studenti
+[LOG] START programma
+[LOG] Caricamento file
+[LOG] START programma
+[LOG] Caricamento file
+[LOG] START programma
+[LOG] Caricamento file
+[LOG] Studenti caricati: 25
+[LOG] START programma
+[LOG] Caricamento file
+[LOG] Studenti caricati: 25
+[LOG] Aggiunto: vins min
+[LOG] END programma
